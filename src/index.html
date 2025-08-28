@@ -1,0 +1,392 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title> Spotify</title>
+    <link rel="icon" href="logo2.png">
+    <link rel="stylesheet" href="output.css" />
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.0/css/all.min.css"
+    />
+  </head>
+  <body class="bg-black text-white ">
+    <nav class="flex justify-between items-center h-15">
+      <!-- logo+home -->
+      <div class="flex items-center gap-3">
+        <a href="#spotify"
+          ><i class="fa-brands fa-spotify text-4xl text-green-700"></i
+        ></a>
+        <a
+          href="#home"
+          class="tranisition duration-200 ease-in-out transform hover:scale-110 hover:bg-gray-400/20 rounded-full"
+          ><i class="fa-solid fa-house text-4xl"></i
+        ></a>
+      </div>
+      <!-- input bar -->
+      <div
+        class="flex items-center bg-gray-500/20 rounded-full px-4 focus-within:ring-2 focus-within:ring-amber-300 focus-within:bg-gray-500/30 transition"
+      >
+        <i class="fa-solid fa-magnifying-glass text-2xl"></i>
+        <input
+          type="text"
+          placeholder="Search for artists, songs, or podcasts"
+          class="text-white rounded-full px-4 py-2 w-100 hover:bg-amber-100/20 focus:outline-none"
+        />
+        <i class="fa-solid fa-microphone text-2xl"></i>
+      </div>
+      <!-- links  -->
+      <div class="flex items-center gap-4 font-bold">
+        <a
+          href="#premium"
+          class="tranisition duration-200 ease-in-out transform hover:scale-110 hover:bg-gray-400/20 rounded-full"
+          >Premium</a
+        >
+        <a
+          href="#support"
+          class="tranisition duration-200 ease-in-out transform hover:scale-110 hover:bg-gray-400/20 rounded-full"
+          >Support</a
+        >
+        <a
+          href="#download"
+          class="tranisition duration-200 ease-in-out transform hover:scale-110 hover:bg-gray-400/20 rounded-full"
+          >Download</a
+        >
+      </div>
+      <!-- right end -->
+      <div class="flex items-center gap-6 font-bold">
+        <a
+          href="#install"
+          class="tranisition duration-200 ease-in-out transform hover:scale-110 hover:bg-gray-400/20 rounded-full"
+          ><i class="fa-solid fa-download"></i>Install</a
+        >
+        <a
+          href="#signup"
+          class="tranisition duration-200 ease-in-out transform hover:scale-110 hover:bg-gray-400/20 rounded-full"
+          >Sign up</a
+        >
+        <button
+          class="bg-white text-black rounded-full p-1 w-30 h-10 tranisition duration-200 ease-in-out transform hover:scale-110 hover:bg-white"
+        >
+          Login in
+        </button>
+      </div>
+    </nav>
+
+    <!-- sidebar -->
+    <!-- header -->
+    <div
+      class="bg-gray-500/20 text-white w-70 h-screen flex flex-col p-4 gap-y-25 rounded-2xl fixed"
+    >
+      <div class="font-bold">
+        Your Library
+        <a href="#playlist" class="pl-30"
+          ><i
+            class="fa-solid fa-plus tranisition duration-200 ease-in-out transform hover:scale-110 hover:bg-gray-400/20 rounded-full"
+          ></i
+        ></a>
+      </div>
+      <!-- middle -->
+      <div class="flex-1 overflow-y-auto space-y-4 pr-2 rounded-2xl scrollbar-hidden">
+        <!-- Card 1 -->
+        <div class="bg-black/20 rounded-lg p-4 space-y-2">
+          <div class="font-bold">Create your first playlist</div>
+          <div class="text-gray-300 text-sm">It’s easy, we’ll help you</div>
+          <button
+            class="bg-white text-black rounded-full px-4 py-1 text-sm font-medium"
+          >
+            Create playlist
+          </button>
+        </div>
+
+        <!-- Card 2 (example of another similar block) -->
+        <div class="bg-black/20 rounded-lg p-4 space-y-2">
+          <div class="font-bold">Let’s find some podcasts</div>
+          <div class="text-gray-300 text-sm">We’ll keep you updated</div>
+          <button
+            class="bg-white text-black rounded-full px-4 py-1 text-sm font-medium"
+          >
+            Browse podcasts
+          </button>
+        </div>
+      </div>
+
+      <!-- footer -->
+      <div class="space-x-5 h-55">
+        <a href="#" class="hover:underline">Legal</a>
+        <a href="#" class="hover:underline">Safety & Privacy Center</a>
+        <a href="#" class="hover:underline">Privacy Policy</a>
+        <a href="#" class="hover:underline">Cookies</a>
+        <a href="#" class="hover:underline">About Ads</a>
+        <a href="#" class="hover:underline">Accessibility</a>
+
+        <div class="">
+          <a
+            href="#"
+            class="tranisition duration-200 ease-in-out hover:font-bold"
+            >Cookies</a
+          >
+        </div>
+        <div class="mt-8">
+          <button
+            class="border-2 rounded-full p-1 w-30 h-10 tranisition duration-200 ease-in-out transform hover:scale-110"
+          >
+            <i class="fa-solid fa-earth-americas pr-6"></i>English
+          </button>
+        </div>
+      </div>
+    </div>
+
+    <!-- main content -->
+    <div class="bg-gray-500/20 text-white ml-73 h-full rounded-2xl p-5">
+      <!-- trending section -->
+      <div class="flex items-center justify-between mb-5 ">
+        <a href="#trending" class="font-bold text-2xl hover:underline"
+          >Trending Songs</a
+        >
+        <a href="#showall" class="text-gray-500 hover:underline">Show all</a>
+      </div>
+      <!-- cards of trending -->
+      <div class=" flex whitespace-nowrap gap-5 overflow-x-auto scrollbar-hidden">
+        <div
+          class=" min-w-[260px] rounded-2xl p-2 hover:bg-gray-500/50"
+        >
+          <img src="image1.jpg" alt="img1" class="rounded-2xl size-50" />
+          <h1 class="hover:underline">Jo Tum Mera Ho</h1>
+          <p class="text-gray-200 hover:underline">Zaib Saadat</p>
+        </div>
+        <!-- card2 -->
+         <div
+          class=" min-w-[260px] rounded-2xl p-2 hover:bg-gray-500/50"
+        >
+          <img src="image2.jpg" alt="img1" class="rounded-2xl size-50" />
+          <h1 class="hover:underline">Abhi Mujh Ma Kahin</h1>
+          <p class="text-gray-200 hover:underline">Sonu nigam</p>
+        </div>
+        <!-- card3 -->
+         <div
+          class=" min-w-[260px] rounded-2xl p-2 hover:bg-gray-500/50"
+        >
+          <img src="image3.jpg" alt="img1" class="rounded-2xl size-50" />
+          <h1 class="hover:underline">Dagaabaaz Re</h1>
+          <p class="text-gray-200 hover:underline">Rahat Fateh Ali Khan</p>
+        </div>
+        <!-- card4 -->
+         <div
+          class=" min-w-[260px] rounded-2xl p-2 hover:bg-gray-500/50"
+        >
+          <img src="image4.jpg" alt="img1" class="rounded-2xl size-50" />
+          <h1 class="hover:underline">Tu Jaane Na</h1>
+          <p class="text-gray-200 hover:underline">Atif Aslam</p>
+        </div>
+        <!-- card5 -->
+         <div
+          class=" min-w-[260px] rounded-2xl p-2 hover:bg-gray-500/50"
+        >
+          <img src="image 5.jpg" alt="img1" class="rounded-2xl size-50" />
+          <h1 class="hover:underline">Dhun</h1>
+          <p class="text-gray-200 hover:underline">Anuv Jain</p>
+        </div>
+        <!-- card6 -->
+         <div
+          class=" min-w-[260px] rounded-2xl p-2 hover:bg-gray-500/50"
+        >
+          <img src="image6.jpg" alt="img1" class="rounded-2xl size-50" />
+          <h1 class="hover:underline">Savera</h1>
+          <p class="text-gray-200 hover:underline">Arijit Singh</p>
+        </div>
+        <!-- card7 -->
+         <div
+          class=" min-w-[260px] rounded-2xl p-2 hover:bg-gray-500/50"
+        >
+          <img src="image7.jpg" alt="img1" class="rounded-2xl size-50" />
+          <h1 class="hover:underline">Sahiba</h1>
+          <p class="text-gray-200 hover:underline">Unknown</p>
+        </div>
+        <!-- card8 -->
+         <div
+          class=" min-w-[260px] rounded-2xl p-2 hover:bg-gray-500/50"
+        >
+          <img src="image8.jpg" alt="img1" class="rounded-2xl size-50" />
+          <h1 class="hover:underline">Hamsafar</h1>
+          <p class="text-gray-200 hover:underline">Arijit Singh</p>
+        </div>
+        <!-- card9 -->
+         <div
+          class=" min-w-[260px] rounded-2xl p-2 hover:bg-gray-500/50"
+        >
+          <img src="image9.jpg" alt="img1" class="rounded-2xl size-50" />
+          <h1 class="hover:underline">Koi Milgaya</h1>
+          <p class="text-gray-200 hover:underline">Unknown</p>
+        </div>
+        <!-- card10 -->
+         <div
+          class=" min-w-[260px] rounded-2xl p-2 hover:bg-gray-500/50"
+        >
+          <img src="image10.jpg" alt="img1" class="rounded-2xl size-50" />
+          <h1 class="hover:underline">Wishes</h1>
+          <p class="text-gray-200 hover:underline">Talwinder</p>
+        </div>
+      </div>
+
+
+
+      <!-- artsits section -->
+        <div class="flex items-center justify-between mb-5">
+        <a href="#trending" class="font-bold text-2xl hover:underline"
+          >Popular Artists</a
+        >
+        <a href="#showall" class="text-gray-500 hover:underline">Show all</a>
+      </div>
+      <!-- cards of Artists -->
+      <div class=" flex whitespace-nowrap gap-5 overflow-x-auto scrollbar-hidden">
+        <div
+          class=" min-w-[260px] rounded-2xl p-2 hover:bg-gray-500/50"
+        >
+          <img src="alizafar.jpg" alt="img1" class="rounded-full size-50" />
+          <h1 class="hover:underline">Ali Zafar</h1>
+          <p class="text-gray-200 hover:underline">Artist</p>
+        </div>
+        <!-- card2 -->
+         <div
+          class=" min-w-[260px] rounded-2xl p-2 hover:bg-gray-500/50"
+        >
+          <img src="anuvjain.jpg" alt="img1" class="rounded-full size-50" />
+          <h1 class="hover:underline">Anuv Jain</h1>
+          <p class="text-gray-200 hover:underline">Artist</p>
+        </div>
+        <!-- card3 -->
+         <div
+          class=" min-w-[260px] rounded-2xl p-2 hover:bg-gray-500/50"
+        >
+          <img src="arijitsingh.jpg" alt="img1" class="rounded-full size-50" />
+          <h1 class="hover:underline">Arijit Singh</h1>
+          <p class="text-gray-200 hover:underline">Artist</p>
+        </div>
+        <!-- card4 -->
+         <div
+          class=" min-w-[260px] rounded-2xl p-2 hover:bg-gray-500/50"
+        >
+          <img src="atifaslam.jpg" alt="img1" class="rounded-full size-50" />
+          <h1 class="hover:underline">Atif Aslam</h1>
+          <p class="text-gray-200 hover:underline">Artist</p>
+        </div>
+        <!-- card5 -->
+         <div
+          class=" min-w-[260px] rounded-2xl p-2 hover:bg-gray-500/50"
+        >
+          <img src="dijit dosan.jpg" alt="img1" class="rounded-full size-50" />
+          <h1 class="hover:underline">Dijit Dosan</h1>
+          <p class="text-gray-200 hover:underline">Artist</p>
+        </div>
+        <!-- card6 -->
+         <div
+          class=" min-w-[260px] rounded-2xl p-2 hover:bg-gray-500/50"
+        >
+          <img src="karan aujla.jpg" alt="img1" class="rounded-full size-50" />
+          <h1 class="hover:underline">Karan Aujla</h1>
+          <p class="text-gray-200 hover:underline">Artist</p>
+        </div>
+        <!-- card7 -->
+         <div
+          class=" min-w-[260px] rounded-2xl p-2 hover:bg-gray-500/50"
+        >
+          <img src="rahat.jpg" alt="img1" class="rounded-full size-50" />
+          <h1 class="hover:underline">Rahat</h1>
+          <p class="text-gray-200 hover:underline">Artist</p>
+        </div>
+        <!-- card8 -->
+          <div
+          class=" min-w-[260px] rounded-2xl p-2 hover:bg-gray-500/50"
+        >
+          <img src="sonu-nigam.jpg" alt="img1" class="rounded-full size-50" />
+          <h1 class="hover:underline">Sonu Nigam</h1>
+          <p class="text-gray-200 hover:underline">Artist</p>
+        </div>
+        <!-- card9 -->
+         <div
+          class=" min-w-[260px] rounded-2xl p-2 hover:bg-gray-500/50"
+        >
+          <img src="tailwinder.jpg" alt="img1" class="rounded-full size-50" />
+          <h1 class="hover:underline">Tailwinder</h1>
+          <p class="text-gray-200 hover:underline">Artist</p>
+        </div>
+        <!-- card10 -->
+         <div
+          class=" min-w-[260px] rounded-2xl p-2 hover:bg-gray-500/50"
+        >
+          <img src="guru.jpg" alt="img1" class="rounded-full size-50" />
+          <h1 class="hover:underline">Guru Randhawa</h1>
+          <p class="text-gray-200 hover:underline">Artist</p>
+        </div>
+      </div>
+      <!-- ending and footer -->
+
+       <footer class=" text-white/80 px-6 md:px-12 pt-10 pb-6">
+  <!-- Top Footer Grid -->
+  <div class="flex flex-col md:flex-row justify-between gap-8">
+    <!-- Footer Links -->
+    <div class="grid grid-cols-2 md:grid-cols-4 gap-8">
+      
+      <!-- Column 1 -->
+      <div class="space-y-2">
+        <h3 class="text-white font-bold mb-2">Company</h3>
+        <p class="hover:underline cursor-pointer text-sm">About</p>
+        <p class="hover:underline cursor-pointer text-sm">Jobs</p>
+        <p class="hover:underline cursor-pointer text-sm">For the Record</p>
+      </div>
+
+      <!-- Column 2 -->
+      <div class="space-y-2">
+        <h3 class="text-white font-bold mb-2">Communities</h3>
+        <p class="hover:underline cursor-pointer text-sm">For Artists</p>
+        <p class="hover:underline cursor-pointer text-sm">Developers</p>
+        <p class="hover:underline cursor-pointer text-sm">Advertising</p>
+        <p class="hover:underline cursor-pointer text-sm">Investors</p>
+        <p class="hover:underline cursor-pointer text-sm">Vendors</p>
+      </div>
+
+      <!-- Column 3 -->
+      <div class="space-y-2">
+        <h3 class="text-white font-bold mb-2">Useful links</h3>
+        <p class="hover:underline cursor-pointer text-sm">Support</p>
+        <p class="hover:underline cursor-pointer text-sm">Free Mobile App</p>
+        <p class="hover:underline cursor-pointer text-sm">Popular by Country</p>
+      </div>
+
+      <!-- Column 4 -->
+      <div class="space-y-2">
+        <h3 class="text-white font-bold mb-2">Spotify Plans</h3>
+        <p class="hover:underline cursor-pointer text-sm">Premium Individual</p>
+        <p class="hover:underline cursor-pointer text-sm">Premium Duo</p>
+        <p class="hover:underline cursor-pointer text-sm">Premium Family</p>
+        <p class="hover:underline cursor-pointer text-sm">Premium Student</p>
+        <p class="hover:underline cursor-pointer text-sm">Spotify Free</p>
+      </div>
+    </div>
+
+    <!-- Social Icons -->
+    <div class="flex items-start gap-4">
+      <div class="bg-neutral-800 p-3 rounded-full hover:bg-neutral-700 cursor-pointer transition">
+        <i class="fab fa-instagram text-white text-lg"></i>
+      </div>
+      <div class="bg-neutral-800 p-3 rounded-full hover:bg-neutral-700 cursor-pointer transition">
+        <i class="fab fa-twitter text-white text-lg"></i>
+      </div>
+      <div class="bg-neutral-800 p-3 rounded-full hover:bg-neutral-700 cursor-pointer transition">
+        <i class="fab fa-facebook-f text-white text-lg"></i>
+      </div>
+    </div>
+  </div>
+
+  <!-- Divider -->
+  <div class="border-t border-white/10 my-6"></div>
+
+  <!-- Copyright -->
+  <p class="text-sm text-white/50">&copy; 2025 ZaibyRajput</p>
+</footer>
+
+    </div>
+  </body>
+</html>
